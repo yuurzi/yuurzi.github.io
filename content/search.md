@@ -1,5 +1,5 @@
 ---
-title: "Search"
+title: "search"
 layout: "search"
 url: ["/pages", "/posts"]
 # description: "Description for Search"

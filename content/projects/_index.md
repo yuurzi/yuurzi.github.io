@@ -1,8 +1,8 @@
 ---
-title: 'Projects'
+title: 'projects'
 ---
 
-## On Hiatus
+# on hiatus
 - [Dell XPS 9500 CometLake OpenCore EFI](https://github.com/yuurzi/dell-xps-9500-cometlake-opencore-efi)
 - [Dell Latitude 7290 KabyLake OpenCore EFI](https://github.com/yuurzi/dell-latitude-7290-kabylake-opencore-efi)
 - [SucklessWindows](https://github.com/SucklessWindows/SucklessWindows): An open and lightweight modification to Windows, designed to optimize performance, privacy and usability.
