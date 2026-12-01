@@ -6,7 +6,7 @@ my name is *"yuurzi"* (pronounced "yuurei", or "幽霊"), live on earth.
 
 big tech skeptic, tech enthusiast, music lover, hobbyist photographer, otaku.
 
-love computers (especially old computers), tech stuff, audio stuff, music, photography, anime/manga and japanese culture in general.
+love computers, tech stuff, audio stuff, music, photography, anime/manga and japanese culture in general.
 
 *tech*: appreciate enthusiast-driven companies and products. prefer [foss](https://en.wikipedia.org/wiki/Free_and_open-source_software) whenever possible. not a fan of [big tech](https://en.wikipedia.org/wiki/Big_Tech) and [ai](https://en.wikipedia.org/wiki/Artificial_intelligence).
 
