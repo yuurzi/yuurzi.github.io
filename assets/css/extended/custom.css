@@ -55,11 +55,11 @@ h6,
 
 :root[data-theme="dark"],
 .dark {
-    --theme: #101010;
+    --theme: #000000;
 }
 
 @media (prefers-color-scheme: dark) {
     :root[data-theme="auto"] {
-        --theme: #101010;
+        --theme: #000000;
     }
 }
