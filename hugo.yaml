@@ -27,9 +27,9 @@ menu:
       name: "me"
       url: "/me"
       weight: 1
-    - identifier: projects
-      name: "projects"
-      url: "/projects"
+    - identifier: prj
+      name: "prj"
+      url: "/prj"
       weight: 2
     - identifier: posts
       name: "posts"
